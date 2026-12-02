@@ -2762,6 +2762,12 @@
       "prices": {
        "Cheapest (team page)": 580.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Cheapest (team page)": 580.0
+      }
      }
     ],
     "match_name": "Arsenal vs Real Madrid",
@@ -2821,7 +2827,7 @@
       "count": 4
      }
     },
-    "last_scraped": "2026-12-02T07:34:53.994059",
+    "last_scraped": "2026-12-02T10:51:47.912059",
     "last_detail": "2026-12-01T17:58:03.926059"
    },
    {
@@ -3985,6 +3991,12 @@
       "prices": {
        "Cheapest (team page)": 219.99
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Cheapest (team page)": 219.99
+      }
      }
     ],
     "match_name": "Arsenal vs Manchester United",
@@ -4048,7 +4060,7 @@
       "count": 5
      }
     },
-    "last_scraped": "2026-12-02T07:34:53.994059",
+    "last_scraped": "2026-12-02T10:51:47.912059",
     "last_detail": "2026-12-01T17:58:03.926059"
    },
    {
@@ -4935,6 +4947,23 @@
       "prices": {
        "Cheapest (team page)": 135.91
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Club Level Shortside": 234.99,
+       "Executive Private Boxes": 1860.85,
+       "Club Level Longside": 272.99,
+       "Shortside Upper Level": 135.9,
+       "Shortside Lower Level": 144.95,
+       "Longside Lower Level": 178.19,
+       "Longside Upper Level": 156.99,
+       "Central Longside Lower": 212.98,
+       "Central Longside Upper": 211.98,
+       "VIP Packages": 2500,
+       "Cannon Club Level": 630,
+       "Diamond Club": 1419.94
+      }
      }
     ],
     "match_name": "Arsenal vs Ipswich Town",
@@ -4950,7 +4979,7 @@
       "count": 86
      },
      "Executive Private Boxes": {
-      "min": 1861.17,
+      "min": 1860.85,
       "count": 18
      },
      "Club Level Longside": {
@@ -4958,12 +4987,12 @@
       "count": 67
      },
      "Shortside Upper Level": {
-      "min": 135.91,
+      "min": 135.9,
       "count": 103
      },
      "Shortside Lower Level": {
       "min": 144.95,
-      "count": 53
+      "count": 55
      },
      "Longside Lower Level": {
       "min": 178.19,
@@ -4994,8 +5023,8 @@
       "count": 4
      }
     },
-    "last_scraped": "2026-12-02T07:34:53.994059",
-    "last_detail": "2026-12-01T17:58:03.926059"
+    "last_scraped": "2026-12-02T10:51:47.912059",
+    "last_detail": "2026-12-02T10:51:47.912059"
    },
    {
     "url": "https://www.footballticketnet.com/premier-league/arsenal-vs-brentford-emirates-stadium-football-tickets/event/126916",
@@ -5877,6 +5906,12 @@
       "prices": {
        "Cheapest (team page)": 106.93
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Cheapest (team page)": 106.93
+      }
      }
     ],
     "match_name": "Arsenal vs Brentford",
@@ -5936,7 +5971,7 @@
       "count": 4
      }
     },
-    "last_scraped": "2026-12-02T07:34:53.994059",
+    "last_scraped": "2026-12-02T10:51:47.912059",
     "last_detail": "2026-12-01T17:58:03.926059"
    },
    {
@@ -6832,6 +6867,23 @@
       "prices": {
        "Cheapest (team page)": 127.79
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Club Level Shortside": 275,
+       "Executive Private Boxes": 1610.03,
+       "Club Level Longside": 324.94,
+       "Shortside Upper Level": 127.79,
+       "Shortside Lower Level": 192.39,
+       "Longside Lower Level": 191.92,
+       "Longside Upper Level": 156.79,
+       "Central Longside Lower": 266.6,
+       "Central Longside Upper": 199.98,
+       "VIP Packages": 2500,
+       "Cannon Club Level": 595,
+       "Diamond Club": 2500
+      }
      }
     ],
     "match_name": "Arsenal vs Newcastle United",
@@ -6844,10 +6896,10 @@
     "latest_prices": {
      "Club Level Shortside": {
       "min": 275,
-      "count": 121
+      "count": 124
      },
      "Executive Private Boxes": {
-      "min": 1789.84,
+      "min": 1610.03,
       "count": 17
      },
      "Club Level Longside": {
@@ -6859,20 +6911,20 @@
       "count": 94
      },
      "Shortside Lower Level": {
-      "min": 192.4,
+      "min": 192.39,
       "count": 52
      },
      "Longside Lower Level": {
-      "min": 191.93,
+      "min": 191.92,
       "count": 67
      },
      "Longside Upper Level": {
-      "min": 156.81,
+      "min": 156.79,
       "count": 74
      },
      "Central Longside Lower": {
       "min": 266.6,
-      "count": 66
+      "count": 65
      },
      "Central Longside Upper": {
       "min": 199.98,
@@ -6883,16 +6935,16 @@
       "count": 4
      },
      "Cannon Club Level": {
-      "min": 650,
-      "count": 7
+      "min": 595,
+      "count": 8
      },
      "Diamond Club": {
       "min": 2500,
       "count": 4
      }
     },
-    "last_scraped": "2026-12-02T07:34:53.994059",
-    "last_detail": "2026-12-01T10:43:39.022259"
+    "last_scraped": "2026-12-02T10:51:47.912059",
+    "last_detail": "2026-12-02T10:51:47.912059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/arsenal-vs-sabah-fc-emirates-stadium-football-tickets/event/134231",
@@ -7774,6 +7826,23 @@
       "prices": {
        "Cheapest (team page)": 76.99
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Club Level Shortside": 140,
+       "Executive Private Boxes": 801.62,
+       "Club Level Longside": 239.9,
+       "Shortside Upper Level": 76.99,
+       "Shortside Lower Level": 96.74,
+       "Longside Lower Level": 122.03,
+       "Longside Upper Level": 87,
+       "Central Longside Lower": 126.96,
+       "Central Longside Upper": 99.9,
+       "VIP Packages": 199.82,
+       "Cannon Club Level": 334.93,
+       "Diamond Club": 2500
+      }
      }
     ],
     "match_name": "Arsenal vs Sabah FC",
@@ -7785,20 +7854,20 @@
     "team": "Arsenal",
     "latest_prices": {
      "Club Level Shortside": {
-      "min": 144.6,
-      "count": 58
+      "min": 140,
+      "count": 54
      },
      "Executive Private Boxes": {
-      "min": 802.74,
+      "min": 801.62,
       "count": 7
      },
      "Club Level Longside": {
       "min": 239.9,
-      "count": 24
+      "count": 23
      },
      "Shortside Upper Level": {
       "min": 76.99,
-      "count": 63
+      "count": 62
      },
      "Shortside Lower Level": {
       "min": 96.74,
@@ -7806,14 +7875,14 @@
      },
      "Longside Lower Level": {
       "min": 122.03,
-      "count": 55
+      "count": 52
      },
      "Longside Upper Level": {
       "min": 87,
       "count": 57
      },
      "Central Longside Lower": {
-      "min": 129.91,
+      "min": 126.96,
       "count": 46
      },
      "Central Longside Upper": {
@@ -7833,8 +7902,8 @@
       "count": 4
      }
     },
-    "last_scraped": "2026-12-02T07:34:53.994059",
-    "last_detail": "2026-12-01T10:43:39.022259"
+    "last_scraped": "2026-12-02T10:51:47.912059",
+    "last_detail": "2026-12-02T10:51:47.912059"
    },
    {
     "url": "https://www.footballticketnet.com/premier-league/arsenal-vs-liverpool-fc-emirates-stadium-football-tickets/event/126912",
@@ -8730,6 +8799,24 @@
       "prices": {
        "Cheapest (team page)": 277.55
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Club Level Shortside": 550,
+       "Executive Private Boxes": 2338.99,
+       "Away Section": 514,
+       "Club Level Longside": 549.9,
+       "Shortside Upper Level": 277.55,
+       "Shortside Lower Level": 368.97,
+       "Longside Lower Level": 403.99,
+       "Longside Upper Level": 353.94,
+       "Central Longside Lower": 458.99,
+       "Central Longside Upper": 382.99,
+       "VIP Packages": 2500,
+       "Cannon Club Level": 600,
+       "Diamond Club": 2500
+      }
      }
     ],
     "match_name": "Arsenal vs Liverpool FC",
@@ -8745,7 +8832,7 @@
       "count": 89
      },
      "Executive Private Boxes": {
-      "min": 2343.54,
+      "min": 2338.99,
       "count": 14
      },
      "Away Section": {
@@ -8762,14 +8849,14 @@
      },
      "Shortside Lower Level": {
       "min": 368.97,
-      "count": 92
+      "count": 91
      },
      "Longside Lower Level": {
-      "min": 406.99,
+      "min": 403.99,
       "count": 96
      },
      "Longside Upper Level": {
-      "min": 353.97,
+      "min": 353.94,
       "count": 91
      },
      "Central Longside Lower": {
@@ -8793,8 +8880,8 @@
       "count": 5
      }
     },
-    "last_scraped": "2026-12-02T07:34:53.994059",
-    "last_detail": "2026-12-01T10:43:39.022259"
+    "last_scraped": "2026-12-02T10:51:47.912059",
+    "last_detail": "2026-12-02T10:51:47.912059"
    },
    {
     "url": "https://www.footballticketnet.com/premier-league/arsenal-vs-afc-bournemouth-emirates-stadium-football-tickets/event/126913",
@@ -9584,20 +9671,38 @@
       "prices": {
        "Cheapest (team page)": 114.94
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Club Level Shortside": 228.99,
+       "Executive Private Boxes": 1294.99,
+       "Away Section": 180,
+       "Club Level Longside": 284,
+       "Shortside Upper Level": 113.95,
+       "Shortside Lower Level": 126.48,
+       "Longside Lower Level": 136.93,
+       "Longside Upper Level": 127.81,
+       "Central Longside Lower": 189,
+       "Central Longside Upper": 189,
+       "VIP Packages": 300,
+       "Cannon Club Level": 300,
+       "Diamond Club": 1650
+      }
      }
     ],
     "match_name": "Arsenal vs AFC Bournemouth",
     "date": "13/12/2026",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-02T07:34:53.994059",
+    "last_scraped": "2026-12-02T10:51:47.912059",
     "opponent": "AFC Bournemouth",
     "start": "2026-12-13T14:00:00+00:00",
     "competition": "Premier League",
     "latest_prices": {
      "Club Level Shortside": {
       "min": 228.99,
-      "count": 211
+      "count": 206
      },
      "Executive Private Boxes": {
       "min": 1294.99,
@@ -9612,7 +9717,7 @@
       "count": 157
      },
      "Shortside Upper Level": {
-      "min": 114.94,
+      "min": 113.95,
       "count": 182
      },
      "Shortside Lower Level": {
@@ -9620,27 +9725,27 @@
       "count": 136
      },
      "Longside Lower Level": {
-      "min": 136.3,
-      "count": 148
+      "min": 136.93,
+      "count": 146
      },
      "Longside Upper Level": {
-      "min": 127.82,
+      "min": 127.81,
       "count": 163
      },
      "Central Longside Lower": {
       "min": 189,
-      "count": 137
+      "count": 135
      },
      "Central Longside Upper": {
       "min": 189,
       "count": 99
      },
      "VIP Packages": {
-      "min": 250,
-      "count": 7
+      "min": 300,
+      "count": 6
      },
      "Cannon Club Level": {
-      "min": 250,
+      "min": 300,
       "count": 9
      },
      "Diamond Club": {
@@ -9648,7 +9753,7 @@
       "count": 5
      }
     },
-    "last_detail": "2026-12-01T10:43:39.022259"
+    "last_detail": "2026-12-02T10:51:47.912059"
    },
    {
     "url": "https://www.footballticketnet.com/premier-league/arsenal-vs-fulham-emirates-stadium-football-tickets/event/126918",
@@ -10403,43 +10508,60 @@
       "prices": {
        "Cheapest (team page)": 151.92
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Club Level Shortside": 443.99,
+       "Executive Private Boxes": 2449.99,
+       "Club Level Longside": 629.97,
+       "Shortside Upper Level": 151.92,
+       "Shortside Lower Level": 196.71,
+       "Longside Lower Level": 206.99,
+       "Longside Upper Level": 175.13,
+       "Central Longside Lower": 276.99,
+       "Central Longside Upper": 228.99,
+       "VIP Packages": 2500,
+       "Cannon Club Level": 670,
+       "Diamond Club": 3722.37
+      }
      }
     ],
     "match_name": "Arsenal vs Fulham",
     "date": "20/02/2027",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-02T07:34:53.994059",
+    "last_scraped": "2026-12-02T10:51:47.912059",
     "opponent": "Fulham",
     "start": "2027-02-20T15:00:00+00:00",
     "competition": "Premier League",
     "latest_prices": {
      "Club Level Shortside": {
       "min": 443.99,
-      "count": 88
+      "count": 90
      },
      "Executive Private Boxes": {
       "min": 2449.99,
       "count": 13
      },
      "Club Level Longside": {
-      "min": 600.71,
+      "min": 629.97,
       "count": 64
      },
      "Shortside Upper Level": {
       "min": 151.92,
-      "count": 90
+      "count": 89
      },
      "Shortside Lower Level": {
       "min": 196.71,
       "count": 47
      },
      "Longside Lower Level": {
-      "min": 207,
+      "min": 206.99,
       "count": 61
      },
      "Longside Upper Level": {
-      "min": 175.23,
+      "min": 175.13,
       "count": 78
      },
      "Central Longside Lower": {
@@ -10463,7 +10585,7 @@
       "count": 4
      }
     },
-    "last_detail": "2026-12-01T10:43:39.022259"
+    "last_detail": "2026-12-02T10:51:47.912059"
    },
    {
     "url": "https://www.footballticketnet.com/premier-league/arsenal-vs-crystal-palace-emirates-stadium-football-tickets/event/126923",
@@ -11201,28 +11323,45 @@
       "prices": {
        "Cheapest (team page)": 144.92
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Club Level Shortside": 418.84,
+       "Executive Private Boxes": 1574.99,
+       "Club Level Longside": 457.97,
+       "Shortside Upper Level": 144.92,
+       "Shortside Lower Level": 176.93,
+       "Longside Lower Level": 230.63,
+       "Longside Upper Level": 158.08,
+       "Central Longside Lower": 280.09,
+       "Central Longside Upper": 196.99,
+       "VIP Packages": 2500,
+       "Cannon Club Level": 569.93,
+       "Diamond Club": 2500
+      }
      }
     ],
     "match_name": "Arsenal vs Crystal Palace",
     "date": "03/03/2027",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-02T07:34:53.994059",
+    "last_scraped": "2026-12-02T10:51:47.912059",
     "opponent": "Crystal Palace",
     "start": "2027-03-03T20:00:00+00:00",
     "competition": "Premier League",
     "latest_prices": {
      "Club Level Shortside": {
-      "min": 423.98,
-      "count": 95
+      "min": 418.84,
+      "count": 93
      },
      "Executive Private Boxes": {
       "min": 1574.99,
       "count": 13
      },
      "Club Level Longside": {
-      "min": 360.55,
-      "count": 62
+      "min": 457.97,
+      "count": 64
      },
      "Shortside Upper Level": {
       "min": 144.92,
@@ -11233,20 +11372,20 @@
       "count": 49
      },
      "Longside Lower Level": {
-      "min": 226.3,
+      "min": 230.63,
       "count": 65
      },
      "Longside Upper Level": {
-      "min": 158.12,
+      "min": 158.08,
       "count": 79
      },
      "Central Longside Lower": {
       "min": 280.09,
-      "count": 62
+      "count": 59
      },
      "Central Longside Upper": {
       "min": 196.99,
-      "count": 52
+      "count": 53
      },
      "VIP Packages": {
       "min": 2500,
@@ -11261,7 +11400,7 @@
       "count": 4
      }
     },
-    "last_detail": "2026-12-01T10:43:39.022259"
+    "last_detail": "2026-12-02T10:51:47.912059"
    },
    {
     "url": "https://www.footballticketnet.com/premier-league/arsenal-vs-sunderland-emirates-stadium-football-tickets/event/126914",
@@ -11976,43 +12115,60 @@
       "prices": {
        "Cheapest (team page)": 189.88
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Club Level Shortside": 443.99,
+       "Executive Private Boxes": 2449.99,
+       "Club Level Longside": 721.97,
+       "Shortside Upper Level": 189.88,
+       "Shortside Lower Level": 221.92,
+       "Longside Lower Level": 248.25,
+       "Longside Upper Level": 206.21,
+       "Central Longside Lower": 352.94,
+       "Central Longside Upper": 258,
+       "VIP Packages": 2500,
+       "Cannon Club Level": 695,
+       "Diamond Club": 2500
+      }
      }
     ],
     "match_name": "Arsenal vs Sunderland",
     "date": "20/03/2027",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-02T07:34:53.994059",
+    "last_scraped": "2026-12-02T10:51:47.912059",
     "opponent": "Sunderland",
     "start": "2027-03-20T15:00:00+00:00",
     "competition": "Premier League",
     "latest_prices": {
      "Club Level Shortside": {
       "min": 443.99,
-      "count": 90
+      "count": 97
      },
      "Executive Private Boxes": {
       "min": 2449.99,
       "count": 13
      },
      "Club Level Longside": {
-      "min": 569.42,
-      "count": 80
+      "min": 721.97,
+      "count": 85
      },
      "Shortside Upper Level": {
-      "min": 189.9,
+      "min": 189.88,
       "count": 103
      },
      "Shortside Lower Level": {
-      "min": 221.93,
+      "min": 221.92,
       "count": 91
      },
      "Longside Lower Level": {
-      "min": 248.26,
+      "min": 248.25,
       "count": 99
      },
      "Longside Upper Level": {
-      "min": 206.24,
+      "min": 206.21,
       "count": 96
      },
      "Central Longside Lower": {
@@ -12028,7 +12184,7 @@
       "count": 4
      },
      "Cannon Club Level": {
-      "min": 700,
+      "min": 695,
       "count": 7
      },
      "Diamond Club": {
@@ -12036,7 +12192,7 @@
       "count": 4
      }
     },
-    "last_detail": "2026-12-01T10:43:39.022259"
+    "last_detail": "2026-12-02T10:51:47.912059"
    },
    {
     "url": "https://www.footballticketnet.com/premier-league/arsenal-vs-aston-villa-emirates-stadium-football-tickets/event/126911",
@@ -12521,6 +12677,23 @@
       "prices": {
        "Cheapest (team page)": 226.68
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Club Level Shortside": 453.94,
+       "Executive Private Boxes": 2449.99,
+       "Club Level Longside": 738.97,
+       "Shortside Upper Level": 216.99,
+       "Shortside Lower Level": 246.99,
+       "Longside Lower Level": 284.78,
+       "Longside Upper Level": 241.98,
+       "Central Longside Lower": 402.97,
+       "Central Longside Upper": 318.88,
+       "VIP Packages": 2500,
+       "Cannon Club Level": 775,
+       "Diamond Club": 2500
+      }
      }
     ],
     "match_name": "Arsenal vs Aston Villa",
@@ -12532,7 +12705,7 @@
     "latest_prices": {
      "Club Level Shortside": {
       "min": 453.94,
-      "count": 98
+      "count": 99
      },
      "Executive Private Boxes": {
       "min": 2449.99,
@@ -12543,16 +12716,16 @@
       "count": 79
      },
      "Shortside Upper Level": {
-      "min": 226.7,
+      "min": 216.99,
       "count": 80
      },
      "Shortside Lower Level": {
-      "min": 260.77,
+      "min": 246.99,
       "count": 93
      },
      "Longside Lower Level": {
       "min": 284.78,
-      "count": 88
+      "count": 87
      },
      "Longside Upper Level": {
       "min": 241.98,
@@ -12560,7 +12733,7 @@
      },
      "Central Longside Lower": {
       "min": 402.97,
-      "count": 84
+      "count": 82
      },
      "Central Longside Upper": {
       "min": 318.88,
@@ -12579,9 +12752,9 @@
       "count": 4
      }
     },
-    "last_detail": "2026-12-01T17:58:03.926059",
+    "last_detail": "2026-12-02T10:51:47.912059",
     "team": "Arsenal",
-    "last_scraped": "2026-12-02T07:34:53.994059"
+    "last_scraped": "2026-12-02T10:51:47.912059"
    },
    {
     "url": "https://www.footballticketnet.com/premier-league/arsenal-vs-tottenham-hotspur-emirates-stadium-football-tickets/event/126924",
@@ -12723,13 +12896,19 @@
       "prices": {
        "Cheapest (team page)": 495.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T10:51:47.912059",
+      "prices": {
+       "Cheapest (team page)": 495.0
+      }
      }
     ],
     "match_name": "Arsenal vs Tottenham Hotspur",
     "date": "01/05/2027",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-02T07:34:53.994059",
+    "last_scraped": "2026-12-02T10:51:47.912059",
     "opponent": "Tottenham Hotspur",
     "start": "2027-05-01T15:00:00+01:00",
     "competition": "Premier League",
@@ -12792,7 +12971,7 @@
   ],
   "team_name": "Arsenal",
   "team_url": "https://www.footballticketnet.com/arsenal-football-tickets",
-  "last_updated": "2026-12-02T07:34:53.994059"
+  "last_updated": "2026-12-02T10:51:47.912059"
  },
  "barcelona": {
   "games": [
@@ -14785,6 +14964,32 @@
       "prices": {
        "Cheapest (team page)": 114.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Goal 1st": 129.99,
+       "Goal 2nd": 114,
+       "Lateral 4th": 263.64,
+       "Lateral 2nd": 178,
+       "Lateral 1st": 189,
+       "Lateral 1st Central": 199.99,
+       "Tribuna 1st": 180,
+       "Tribuna 2nd": 247,
+       "Tribuna 3rd": 170.64,
+       "Tribuna 2nd Central": 269,
+       "Lateral 2nd Central": 222,
+       "Tribuna 1st Central": 212.05,
+       "Barca VIP Hospitality Gold Package": 810,
+       "Barca VIP Hospitality Players Zone": 660,
+       "Barca VIP Hospitality Panoramic": 2440,
+       "Barca VIP Hospitality Balcony": 650,
+       "Corner 4th": 235,
+       "Corner 3rd": 222.83,
+       "Corner 2nd": 134.98,
+       "Corner 1st": 153,
+       "Barca VIP Hospitality Pitch Row": 840
+      }
      }
     ],
     "match_name": "FC Barcelona vs Celta Vigo",
@@ -14796,7 +15001,7 @@
     "team": "FC Barcelona",
     "latest_prices": {
      "Goal 1st": {
-      "min": 130,
+      "min": 129.99,
       "count": 15
      },
      "Goal 2nd": {
@@ -14804,7 +15009,7 @@
       "count": 11
      },
      "Lateral 4th": {
-      "min": 263.5,
+      "min": 263.64,
       "count": 7
      },
      "Lateral 2nd": {
@@ -14820,15 +15025,15 @@
       "count": 14
      },
      "Tribuna 1st": {
-      "min": 190,
+      "min": 180,
       "count": 25
      },
      "Tribuna 2nd": {
       "min": 247,
-      "count": 11
+      "count": 12
      },
      "Tribuna 3rd": {
-      "min": 170.6,
+      "min": 170.64,
       "count": 16
      },
      "Tribuna 2nd Central": {
@@ -14840,8 +15045,8 @@
       "count": 9
      },
      "Tribuna 1st Central": {
-      "min": 230,
-      "count": 12
+      "min": 212.05,
+      "count": 13
      },
      "Barca VIP Hospitality Gold Package": {
       "min": 810,
@@ -14864,7 +15069,7 @@
       "count": 1
      },
      "Corner 3rd": {
-      "min": 222.26,
+      "min": 222.83,
       "count": 3
      },
      "Corner 2nd": {
@@ -14872,7 +15077,7 @@
       "count": 17
      },
      "Corner 1st": {
-      "min": 156,
+      "min": 153,
       "count": 14
      },
      "Barca VIP Hospitality Pitch Row": {
@@ -14880,8 +15085,8 @@
       "count": 1
      }
     },
-    "last_scraped": "2026-12-02T07:35:16.450859",
-    "last_detail": "2026-12-01T10:54:48.516259"
+    "last_scraped": "2026-12-02T11:07:47.656059",
+    "last_detail": "2026-12-02T11:07:47.656059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/fc-barcelona-vs-manchester-city-spotify-camp-nou-football-tickets/event/134191",
@@ -15790,6 +15995,30 @@
       "prices": {
        "Cheapest (team page)": 371.13
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Barca VIP Hospitality Silver Package": 1430,
+       "Goal 1st": 371.13,
+       "Goal 2nd": 390,
+       "Lateral 4th": 549.55,
+       "Lateral 2nd": 450,
+       "Lateral 1st": 400.8,
+       "Lateral 1st Central": 543,
+       "Tribuna 1st": 457.55,
+       "Tribuna 2nd": 415,
+       "Tribuna 3rd": 994.21,
+       "Tribuna 2nd Central": 734.4,
+       "Lateral 2nd Central": 525,
+       "Tribuna 1st Central": 782.4,
+       "Barca VIP Hospitality Gold Package": 2165,
+       "Away Section": 599.3,
+       "Barca VIP Hospitality Players Zone": 2490,
+       "Barca VIP Hospitality Balcony": 1480,
+       "Corner 2nd": 425,
+       "Corner 1st": 390.29
+      }
      }
     ],
     "match_name": "FC Barcelona vs Manchester City",
@@ -15817,27 +16046,27 @@
       "count": 1
      },
      "Lateral 2nd": {
-      "min": 470.47,
-      "count": 13
+      "min": 450,
+      "count": 14
      },
      "Lateral 1st": {
       "min": 400.8,
-      "count": 27
+      "count": 24
      },
      "Lateral 1st Central": {
-      "min": 529,
+      "min": 543,
       "count": 18
      },
      "Tribuna 1st": {
-      "min": 457,
-      "count": 27
+      "min": 457.55,
+      "count": 25
      },
      "Tribuna 2nd": {
       "min": 415,
       "count": 22
      },
      "Tribuna 3rd": {
-      "min": 1297.89,
+      "min": 994.21,
       "count": 2
      },
      "Tribuna 2nd Central": {
@@ -15845,8 +16074,8 @@
       "count": 9
      },
      "Lateral 2nd Central": {
-      "min": 583.6,
-      "count": 9
+      "min": 525,
+      "count": 10
      },
      "Tribuna 1st Central": {
       "min": 782.4,
@@ -15857,11 +16086,11 @@
       "count": 2
      },
      "Away Section": {
-      "min": 599.05,
-      "count": 1
+      "min": 599.3,
+      "count": 2
      },
      "Barca VIP Hospitality Players Zone": {
-      "min": 2485,
+      "min": 2490,
       "count": 7
      },
      "Barca VIP Hospitality Balcony": {
@@ -15874,11 +16103,11 @@
      },
      "Corner 1st": {
       "min": 390.29,
-      "count": 14
+      "count": 15
      }
     },
-    "last_scraped": "2026-12-02T07:35:16.450859",
-    "last_detail": "2026-12-01T10:54:48.516259"
+    "last_scraped": "2026-12-02T11:07:47.656059",
+    "last_detail": "2026-12-02T11:07:47.656059"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-la-liga/fc-barcelona-vs-real-sociedad-spotify-camp-nou-football-tickets/event/132046",
@@ -16805,6 +17034,28 @@
       "prices": {
        "Cheapest (team page)": 164.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Goal 1st": 172,
+       "Goal 2nd": 164,
+       "Goal 3rd": 192.74,
+       "Lateral 4th": 554.56,
+       "Lateral 2nd": 207,
+       "Lateral 1st": 210,
+       "Lateral 1st Central": 242,
+       "Tribuna 1st": 258.99,
+       "Tribuna 2nd": 252,
+       "Tribuna 3rd": 322.63,
+       "Tribuna 2nd Central": 282,
+       "Lateral 2nd Central": 232,
+       "Tribuna 1st Central": 296,
+       "Barca VIP Hospitality Players Zone": 795,
+       "Barca VIP Hospitality Balcony": 720.62,
+       "Corner 2nd": 177.9,
+       "Corner 1st": 180.4
+      }
      }
     ],
     "match_name": "FC Barcelona vs Real Sociedad",
@@ -16875,21 +17126,17 @@
       "min": 720.62,
       "count": 1
      },
-     "Corner 3rd": {
-      "min": 259.87,
-      "count": 5
-     },
      "Corner 2nd": {
       "min": 177.9,
-      "count": 22
+      "count": 20
      },
      "Corner 1st": {
       "min": 180.4,
       "count": 16
      }
     },
-    "last_scraped": "2026-12-02T07:35:16.450859",
-    "last_detail": "2026-12-01T10:54:48.516259"
+    "last_scraped": "2026-12-02T11:07:47.656059",
+    "last_detail": "2026-12-02T11:07:47.656059"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-la-liga/fc-barcelona-vs-elche-spotify-camp-nou-football-tickets/event/132050",
@@ -17801,6 +18048,29 @@
       "prices": {
        "Cheapest (team page)": 131.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Goal 1st": 139,
+       "Goal 2nd": 131,
+       "Goal 3rd": 180,
+       "Lateral 4th": 297.53,
+       "Lateral 2nd": 173,
+       "Lateral 1st": 191,
+       "Lateral 1st Central": 237,
+       "Tribuna 1st": 245,
+       "Tribuna 2nd": 248,
+       "Tribuna 3rd": 264.25,
+       "Tribuna 2nd Central": 276,
+       "Lateral 2nd Central": 224,
+       "Tribuna 1st Central": 306,
+       "Barca VIP Hospitality Players Zone": 795,
+       "Corner 4th": 285,
+       "Corner 3rd": 271.17,
+       "Corner 2nd": 146,
+       "Corner 1st": 152
+      }
      }
     ],
     "match_name": "FC Barcelona vs Elche",
@@ -17884,8 +18154,8 @@
       "count": 19
      }
     },
-    "last_scraped": "2026-12-02T07:35:16.450859",
-    "last_detail": "2026-12-01T10:54:48.516259"
+    "last_scraped": "2026-12-02T11:07:47.656059",
+    "last_detail": "2026-12-02T11:07:47.656059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/fc-barcelona-vs-como-spotify-camp-nou-football-tickets/event/134204",
@@ -18785,6 +19055,26 @@
       "prices": {
        "Cheapest (team page)": 183.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Goal 1st": 186,
+       "Goal 2nd": 183,
+       "Lateral 4th": 300,
+       "Lateral 2nd": 231,
+       "Lateral 1st": 247,
+       "Lateral 1st Central": 287,
+       "Tribuna 1st": 309.28,
+       "Tribuna 2nd": 301,
+       "Tribuna 3rd": 370.79,
+       "Tribuna 2nd Central": 365,
+       "Lateral 2nd Central": 250,
+       "Tribuna 1st Central": 405,
+       "Barca VIP Hospitality Players Zone": 900,
+       "Corner 2nd": 196,
+       "Corner 1st": 194.93
+      }
      }
     ],
     "match_name": "FC Barcelona vs Como",
@@ -18809,7 +19099,7 @@
      },
      "Lateral 2nd": {
       "min": 231,
-      "count": 21
+      "count": 20
      },
      "Lateral 1st": {
       "min": 247,
@@ -18852,12 +19142,12 @@
       "count": 26
      },
      "Corner 1st": {
-      "min": 194.95,
+      "min": 194.93,
       "count": 21
      }
     },
-    "last_scraped": "2026-12-02T07:35:16.450859",
-    "last_detail": "2026-12-01T10:54:48.516259"
+    "last_scraped": "2026-12-02T11:07:47.656059",
+    "last_detail": "2026-12-02T11:07:47.656059"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-la-liga/fc-barcelona-vs-valencia-cf-spotify-camp-nou-football-tickets/event/132045",
@@ -19786,6 +20076,29 @@
       "prices": {
        "Cheapest (team page)": 137.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Goal 1st": 149,
+       "Goal 2nd": 137,
+       "Goal 3rd": 180,
+       "Lateral 4th": 328.02,
+       "Lateral 2nd": 202,
+       "Lateral 1st": 226,
+       "Lateral 1st Central": 291,
+       "Tribuna 1st": 281.24,
+       "Tribuna 2nd": 283.51,
+       "Tribuna 3rd": 299.82,
+       "Tribuna 2nd Central": 330,
+       "Lateral 2nd Central": 264,
+       "Tribuna 1st Central": 360.82,
+       "Barca VIP Hospitality Players Zone": 850,
+       "Corner 4th": 300,
+       "Corner 3rd": 297.43,
+       "Corner 2nd": 167,
+       "Corner 1st": 182
+      }
      }
     ],
     "match_name": "FC Barcelona vs Valencia CF",
@@ -19809,7 +20122,7 @@
       "count": 1
      },
      "Lateral 4th": {
-      "min": 324.52,
+      "min": 328.02,
       "count": 9
      },
      "Lateral 2nd": {
@@ -19833,7 +20146,7 @@
       "count": 21
      },
      "Tribuna 3rd": {
-      "min": 299.75,
+      "min": 299.82,
       "count": 20
      },
      "Tribuna 2nd Central": {
@@ -19869,8 +20182,8 @@
       "count": 19
      }
     },
-    "last_scraped": "2026-12-02T07:35:16.450859",
-    "last_detail": "2026-12-01T10:54:48.516259"
+    "last_scraped": "2026-12-02T11:07:47.656059",
+    "last_detail": "2026-12-02T11:07:47.656059"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-super-cup/fc-barcelona-vs-atletico-madrid-ataturk-olympic-stadium-football-tickets/event/126847",
@@ -20994,6 +21307,28 @@
       "prices": {
        "Cheapest (team page)": 112.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Goal 1st": 600,
+       "Lateral 3rd Central": 175.18,
+       "Lateral 2nd": 330,
+       "Lateral 1st": 134.49,
+       "Lateral 1st Central": 150,
+       "Tribuna 1st": 160,
+       "Tribuna 2nd": 169.17,
+       "Tribuna 3rd": 246.38,
+       "Lateral 2nd Central": 175,
+       "Tribuna 1st Central": 175,
+       "Barca VIP Hospitality Players Zone": 425,
+       "Barca VIP Hospitality Panoramic": 2360,
+       "Corner 4th": 300,
+       "Corner 3rd": 120.12,
+       "Corner 2nd": 125,
+       "Corner 1st": 275,
+       "Barca VIP Hospitality Pitch Row": 980
+      }
      }
     ],
     "match_name": "FC Barcelona vs Atl\u00e9tico Madrid",
@@ -21005,63 +21340,51 @@
     "team": "FC Barcelona",
     "latest_prices": {
      "Goal 1st": {
-      "min": 100,
-      "count": 12
+      "min": 600,
+      "count": 1
      },
-     "Goal 2nd": {
-      "min": 112,
-      "count": 8
-     },
-     "Lateral 4th": {
-      "min": 337.43,
-      "count": 9
-     },
-     "Lateral 3rd": {
-      "min": 210.11,
+     "Lateral 3rd Central": {
+      "min": 175.18,
       "count": 1
      },
      "Lateral 2nd": {
-      "min": 107.99,
-      "count": 10
+      "min": 330,
+      "count": 1
      },
      "Lateral 1st": {
-      "min": 128,
-      "count": 18
+      "min": 134.49,
+      "count": 7
      },
      "Lateral 1st Central": {
-      "min": 140,
-      "count": 12
+      "min": 150,
+      "count": 3
      },
      "Tribuna 1st": {
       "min": 160,
-      "count": 15
+      "count": 4
      },
      "Tribuna 2nd": {
       "min": 169.17,
-      "count": 11
+      "count": 3
      },
      "Tribuna 3rd": {
-      "min": 170.28,
-      "count": 15
-     },
-     "Tribuna 2nd Central": {
-      "min": 275,
-      "count": 8
+      "min": 246.38,
+      "count": 4
      },
      "Lateral 2nd Central": {
       "min": 175,
-      "count": 9
+      "count": 1
      },
      "Tribuna 1st Central": {
-      "min": 150,
-      "count": 13
+      "min": 175,
+      "count": 1
      },
      "Barca VIP Hospitality Players Zone": {
-      "min": 470,
-      "count": 5
+      "min": 425,
+      "count": 6
      },
-     "Barca VIP Hospitality Balcony": {
-      "min": 870,
+     "Barca VIP Hospitality Panoramic": {
+      "min": 2360,
       "count": 1
      },
      "Corner 4th": {
@@ -21069,24 +21392,24 @@
       "count": 1
      },
      "Corner 3rd": {
-      "min": 105.1,
-      "count": 9
+      "min": 120.12,
+      "count": 6
      },
      "Corner 2nd": {
-      "min": 124,
-      "count": 11
+      "min": 125,
+      "count": 1
      },
      "Corner 1st": {
-      "min": 102.05,
-      "count": 12
+      "min": 275,
+      "count": 2
      },
      "Barca VIP Hospitality Pitch Row": {
       "min": 980,
       "count": 1
      }
     },
-    "last_scraped": "2026-12-02T07:35:16.450859",
-    "last_detail": "2026-12-01T18:11:30.087059"
+    "last_scraped": "2026-12-02T11:07:47.656059",
+    "last_detail": "2026-12-02T11:07:47.656059"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-la-liga/fc-barcelona-vs-levante-ud-spotify-camp-nou-football-tickets/event/132051",
@@ -22015,6 +22338,12 @@
       "prices": {
        "Cheapest (team page)": 138.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Cheapest (team page)": 138.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Levante UD",
@@ -22098,7 +22427,7 @@
       "count": 18
      }
     },
-    "last_scraped": "2026-12-02T07:35:16.450859",
+    "last_scraped": "2026-12-02T11:07:47.656059",
     "last_detail": "2026-12-01T10:54:48.516259"
    },
    {
@@ -22869,13 +23198,19 @@
       "prices": {
        "Cheapest (team page)": 170.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Cheapest (team page)": 170.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Real Betis",
     "date": "07/03/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-02T07:35:16.450859",
+    "last_scraped": "2026-12-02T11:07:47.656059",
     "opponent": "Real Betis",
     "start": "2027-03-07T17:00:00+01:00",
     "competition": "Spanish La Liga",
@@ -23711,13 +24046,19 @@
       "prices": {
        "Cheapest (team page)": 148.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Cheapest (team page)": 148.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Deportivo La Coruna",
     "date": "14/03/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-02T07:35:16.450859",
+    "last_scraped": "2026-12-02T11:07:47.656059",
     "opponent": "Deportivo La Coru\u00f1a",
     "start": "2027-03-14T17:00:00+01:00",
     "competition": "Spanish La Liga",
@@ -24570,13 +24911,19 @@
       "prices": {
        "Cheapest (team page)": 160.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Cheapest (team page)": 160.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Sevilla FC",
     "date": "04/04/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-02T07:35:16.450859",
+    "last_scraped": "2026-12-02T11:07:47.656059",
     "opponent": "Sevilla FC",
     "start": "2027-04-04T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -25429,13 +25776,19 @@
       "prices": {
        "Cheapest (team page)": 182.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Cheapest (team page)": 182.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs RCD Espanyol",
     "date": "18/04/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-02T07:35:16.450859",
+    "last_scraped": "2026-12-02T11:07:47.656059",
     "opponent": "RCD Espanyol",
     "start": "2027-04-18T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -26123,13 +26476,19 @@
       "prices": {
        "Cheapest (team page)": 545.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Category 1": 545
+      }
      }
     ],
     "match_name": "FC Barcelona vs Atl\u00e9tico Madrid",
     "date": "02/02/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-02T07:35:16.450859",
+    "last_scraped": "2026-12-02T11:07:47.656059",
     "opponent": "Atl\u00e9tico Madrid",
     "start": "2027-02-02T22:00:00+03:00",
     "competition": "Spanish Super Cup",
@@ -26139,7 +26498,7 @@
       "count": 10
      }
     },
-    "last_detail": "2026-12-01T10:54:48.516259"
+    "last_detail": "2026-12-02T11:07:47.656059"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-la-liga/fc-barcelona-vs-ca-osasuna-spotify-camp-nou-football-tickets/event/132052",
@@ -26878,13 +27237,19 @@
       "prices": {
        "Cheapest (team page)": 146.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:07:47.656059",
+      "prices": {
+       "Cheapest (team page)": 146.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs CA Osasuna",
     "date": "02/05/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-02T07:35:16.450859",
+    "last_scraped": "2026-12-02T11:07:47.656059",
     "opponent": "CA Osasuna",
     "start": "2027-05-02T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -26967,7 +27332,7 @@
   ],
   "team_name": "FC Barcelona",
   "team_url": "https://www.footballticketnet.com/fc-barcelona-football-tickets",
-  "last_updated": "2026-12-02T07:35:16.450859"
+  "last_updated": "2026-12-02T11:07:47.656059"
  },
  "champions-league": {
   "games": [
@@ -39312,13 +39677,21 @@
       "prices": {
        "Cheapest (team page)": 230.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Category 1": 365,
+       "Category 2": 230,
+       "Category 1 Premium": 420
+      }
      }
     ],
     "match_name": "Villarreal CF vs Sabah FC",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Sabah FK",
     "start": "2026-12-08T18:45:00+01:00",
     "competition": "Champions League",
@@ -39336,7 +39709,7 @@
       "count": 1
      }
     },
-    "last_detail": "2026-12-01T11:26:40.444259"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/viking-fk-vs-feyenoord-viking-stadion-football-tickets/event/134306",
@@ -40030,43 +40403,54 @@
       "prices": {
        "Cheapest (team page)": 119.86
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Away Section": 125.13,
+       "Shortside Upper Level": 119.86,
+       "Shortside Lower Level": 124.65,
+       "Longside Lower Level": 130.65,
+       "Longside Upper Level": 125.85,
+       "VIP Packages:": 358.37
+      }
      }
     ],
     "match_name": "Aston Villa vs Paris Saint-Germain",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Paris Saint-Germain",
     "start": "2026-12-08T20:00:00+00:00",
     "competition": "Champions League",
     "latest_prices": {
      "Away Section": {
-      "min": 125.09,
+      "min": 125.13,
       "count": 1
      },
      "Shortside Upper Level": {
-      "min": 119.81,
+      "min": 119.86,
       "count": 10
      },
      "Shortside Lower Level": {
-      "min": 124.6,
+      "min": 124.65,
       "count": 47
      },
      "Longside Lower Level": {
-      "min": 146.17,
-      "count": 104
+      "min": 130.65,
+      "count": 105
      },
      "Longside Upper Level": {
-      "min": 125.8,
-      "count": 36
+      "min": 125.85,
+      "count": 35
      },
      "VIP Packages:": {
-      "min": 413.33,
+      "min": 358.37,
       "count": 16
      }
     },
-    "last_detail": "2026-12-01T11:26:40.444259"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/manchester-united-vs-rb-leipzig-old-trafford-football-tickets/event/134274",
@@ -40796,71 +41180,89 @@
       "prices": {
        "Cheapest (team page)": 75.22
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Salford Suite": 239.72,
+       "Quadrant Executive Suites": 173.8,
+       "Manchester Suite": 269.68,
+       "Executive Private Boxes": 2996.48,
+       "South Stand Suite": 269.68,
+       "Stretford End": 76.3,
+       "Shortside Upper Level": 75.22,
+       "Shortside Lower Level": 76.3,
+       "Longside Lower Level": 76.3,
+       "Central Longside Lower": 149.81,
+       "VIP Packages": 147.5,
+       "Longside Upper Level 400": 95.11,
+       "Longside Upper Level 300": 101.83
+      }
      }
     ],
     "match_name": "Manchester United vs RB Leipzig",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "RB Leipzig",
     "start": "2026-12-08T20:00:00+00:00",
     "competition": "Champions League",
     "latest_prices": {
      "Salford Suite": {
-      "min": 239.62,
+      "min": 239.72,
       "count": 8
      },
      "Quadrant Executive Suites": {
-      "min": 173.72,
+      "min": 173.8,
       "count": 22
      },
      "Manchester Suite": {
-      "min": 269.57,
+      "min": 269.68,
       "count": 10
      },
      "Executive Private Boxes": {
-      "min": 2995.24,
+      "min": 2996.48,
       "count": 4
      },
      "South Stand Suite": {
-      "min": 269.57,
+      "min": 269.68,
       "count": 13
      },
      "Stretford End": {
-      "min": 86.45,
+      "min": 76.3,
       "count": 71
      },
      "Shortside Upper Level": {
-      "min": 75.19,
+      "min": 75.22,
       "count": 62
      },
      "Shortside Lower Level": {
-      "min": 86.45,
+      "min": 76.3,
       "count": 45
      },
      "Longside Lower Level": {
-      "min": 86.45,
+      "min": 76.3,
       "count": 95
      },
      "Central Longside Lower": {
-      "min": 149.76,
+      "min": 149.81,
       "count": 70
      },
      "VIP Packages": {
-      "min": 147.51,
+      "min": 147.5,
       "count": 28
      },
      "Longside Upper Level 400": {
-      "min": 95.1,
+      "min": 95.11,
       "count": 54
      },
      "Longside Upper Level 300": {
-      "min": 101.79,
+      "min": 101.83,
       "count": 45
      }
     },
-    "last_detail": "2026-12-01T11:26:40.444259"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/fc-barcelona-vs-manchester-city-spotify-camp-nou-football-tickets/event/134191",
@@ -41636,17 +42038,41 @@
       "prices": {
        "Cheapest (team page)": 371.13
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Barca VIP Hospitality Silver Package": 1430,
+       "Goal 1st": 371.13,
+       "Goal 2nd": 390,
+       "Lateral 4th": 549.55,
+       "Lateral 2nd": 450,
+       "Lateral 1st": 400.8,
+       "Lateral 1st Central": 543,
+       "Tribuna 1st": 457.55,
+       "Tribuna 2nd": 415,
+       "Tribuna 3rd": 994.21,
+       "Tribuna 2nd Central": 734.4,
+       "Lateral 2nd Central": 525,
+       "Tribuna 1st Central": 782.4,
+       "Barca VIP Hospitality Gold Package": 2165,
+       "Away Section": 599.3,
+       "Barca VIP Hospitality Players Zone": 2490,
+       "Barca VIP Hospitality Balcony": 1480,
+       "Corner 2nd": 425,
+       "Corner 1st": 390.29
+      }
      }
     ],
     "match_name": "FC Barcelona vs Manchester City",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Manchester City",
     "start": "2026-12-08T21:00:00+01:00",
     "competition": "Champions League",
-    "last_detail": "2026-12-01T10:54:48.516259",
+    "last_detail": "2026-12-02T11:07:47.656059",
     "latest_prices": {
      "Barca VIP Hospitality Silver Package": {
       "min": 1430,
@@ -41665,27 +42091,27 @@
       "count": 1
      },
      "Lateral 2nd": {
-      "min": 470.47,
-      "count": 13
+      "min": 450,
+      "count": 14
      },
      "Lateral 1st": {
       "min": 400.8,
-      "count": 27
+      "count": 24
      },
      "Lateral 1st Central": {
-      "min": 529,
+      "min": 543,
       "count": 18
      },
      "Tribuna 1st": {
-      "min": 457,
-      "count": 27
+      "min": 457.55,
+      "count": 25
      },
      "Tribuna 2nd": {
       "min": 415,
       "count": 22
      },
      "Tribuna 3rd": {
-      "min": 1297.89,
+      "min": 994.21,
       "count": 2
      },
      "Tribuna 2nd Central": {
@@ -41693,8 +42119,8 @@
       "count": 9
      },
      "Lateral 2nd Central": {
-      "min": 583.6,
-      "count": 9
+      "min": 525,
+      "count": 10
      },
      "Tribuna 1st Central": {
       "min": 782.4,
@@ -41705,11 +42131,11 @@
       "count": 2
      },
      "Away Section": {
-      "min": 599.05,
-      "count": 1
+      "min": 599.3,
+      "count": 2
      },
      "Barca VIP Hospitality Players Zone": {
-      "min": 2485,
+      "min": 2490,
       "count": 7
      },
      "Barca VIP Hospitality Balcony": {
@@ -41722,7 +42148,7 @@
      },
      "Corner 1st": {
       "min": 390.29,
-      "count": 14
+      "count": 15
      }
     }
    },
@@ -42394,20 +42820,34 @@
       "prices": {
        "Cheapest (team page)": 88.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Category 3": 109,
+       "Category 4": 88,
+       "Category 1 Silver": 133,
+       "Category 1 Gold": 140.14,
+       "Category 1 Platinum": 174,
+       "Category 1": 153,
+       "Category 2": 128,
+       "VIP Business Seats": 1150,
+       "Standing": 120
+      }
      }
     ],
     "match_name": "Bayern Munich vs SK Slavia Prague",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "SK Slavia Prague",
     "start": "2026-12-08T21:00:00+01:00",
     "competition": "Champions League",
     "latest_prices": {
      "Category 3": {
       "min": 109,
-      "count": 35
+      "count": 36
      },
      "Category 4": {
       "min": 88,
@@ -42431,18 +42871,18 @@
      },
      "Category 2": {
       "min": 128,
-      "count": 43
+      "count": 42
      },
      "VIP Business Seats": {
       "min": 1150,
       "count": 1
      },
      "Standing": {
-      "min": 130,
+      "min": 120,
       "count": 15
      }
     },
-    "last_detail": "2026-12-01T11:26:40.444259"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/ssc-napoli-vs-club-brugge-stadio-diego-armando-maradona-football-tickets/event/134246",
@@ -43085,39 +43525,44 @@
       "prices": {
        "Cheapest (team page)": 40.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Category 1 Silver": 67.35,
+       "Category 1 Gold": 50,
+       "Category 1 Platinum": 50,
+       "Category 2": 40
+      }
      }
     ],
     "match_name": "SSC Napoli vs Club Brugge",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Club Brugge",
     "start": "2026-12-08T21:00:00+01:00",
     "competition": "Champions League",
     "latest_prices": {
      "Category 1 Silver": {
-      "min": 69.99,
+      "min": 67.35,
       "count": 12
      },
      "Category 1 Gold": {
       "min": 50,
-      "count": 5
+      "count": 4
      },
      "Category 1 Platinum": {
-      "min": 69.99,
+      "min": 50,
       "count": 18
-     },
-     "Category 1": {
-      "min": 130,
-      "count": 1
      },
      "Category 2": {
       "min": 40,
-      "count": 5
+      "count": 2
      }
     },
-    "last_detail": "2026-12-01T11:26:40.444259"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/as-roma-vs-sporting-lisbon-stadio-olimpico-football-tickets/event/134268",
@@ -43469,13 +43914,25 @@
       "prices": {
        "Cheapest (team page)": 70.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Tribuna Onore Sinistra": 1170,
+       "Curva": 70,
+       "Distinti": 78,
+       "Tribuna Tevere": 102,
+       "Tribuna Tevere Central": 153,
+       "Tribuna Monte Mario": 128.5,
+       "Tribuna Monte Mario Central": 174
+      }
      }
     ],
     "match_name": "AS Roma vs Sporting Lisbon",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Sporting Lisbon",
     "start": "2026-12-08T21:00:00+01:00",
     "competition": "Champions League",
@@ -43486,7 +43943,7 @@
      },
      "Curva": {
       "min": 70,
-      "count": 17
+      "count": 15
      },
      "Distinti": {
       "min": 78,
@@ -43502,14 +43959,14 @@
      },
      "Tribuna Monte Mario": {
       "min": 128.5,
-      "count": 24
+      "count": 26
      },
      "Tribuna Monte Mario Central": {
       "min": 174,
       "count": 11
      }
     },
-    "last_detail": "2026-12-01T11:26:40.444259"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/bodo-glimt-vs-lask-aspmyra-stadion-football-tickets/event/134296",
@@ -44818,13 +45275,19 @@
       "prices": {
        "Cheapest (team page)": 345.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Category 1": 345
+      }
      }
     ],
     "match_name": "Viking FK vs Feyenoord",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Feyenoord",
     "start": "2026-12-08T18:45:00+01:00",
     "competition": "Champions League",
@@ -44834,7 +45297,7 @@
       "count": 1
      }
     },
-    "last_detail": "2026-12-01T11:26:40.444259"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/aek-athens-vs-galatasaray-allwyn-arena-football-tickets/event/134309",
@@ -45156,13 +45619,25 @@
       "prices": {
        "Cheapest (team page)": 375.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Category 3": 500,
+       "Category 1": 749.99,
+       "Category 2": 750,
+       "Away Section": 750,
+       "Shortside Upper Level": 499.99,
+       "Shortside Lower Level": 739.99,
+       "Longside Lower Level": 375
+      }
      }
     ],
     "match_name": "AEK Athens vs Galatasaray",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Galatasaray",
     "start": "2026-12-08T22:00:00+02:00",
     "competition": "Champions League",
@@ -45180,7 +45655,7 @@
       "count": 1
      },
      "Away Section": {
-      "min": 795,
+      "min": 750,
       "count": 1
      },
      "Shortside Upper Level": {
@@ -45196,7 +45671,7 @@
       "count": 3
      }
     },
-    "last_detail": "2026-12-01T11:26:40.444259"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/real-betis-vs-como-estadio-de-la-cartuja-football-tickets/event/134265",
@@ -45512,13 +45987,22 @@
       "prices": {
        "Cheapest (team page)": 103.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Category 3": 103,
+       "Category 1": 175,
+       "Category 2": 106.47,
+       "Category 1 Premium": 134.54
+      }
      }
     ],
     "match_name": "Real Betis vs Como",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Como",
     "start": "2026-12-09T18:45:00+01:00",
     "competition": "Champions League",
@@ -45528,11 +46012,11 @@
       "count": 4
      },
      "Category 1": {
-      "min": 160,
+      "min": 175,
       "count": 1
      },
      "Category 2": {
-      "min": 106.08,
+      "min": 106.47,
       "count": 3
      },
      "Category 1 Premium": {
@@ -45540,7 +46024,7 @@
       "count": 7
      }
     },
-    "last_detail": "2026-12-01T11:26:40.444259"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/sk-slovan-bratislava-vs-shakhtar-donetsk-tehelne-pole-football-tickets/event/134290",
@@ -45851,13 +46335,19 @@
       "prices": {
        "Cheapest (team page)": 40.04
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 40.04
+      }
      }
     ],
     "match_name": "SK Slovan Bratislava vs Shakhtar Donetsk",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Shakhtar Donetsk",
     "start": "2026-12-09T18:45:00+01:00",
     "competition": "Champions League",
@@ -46236,13 +46726,19 @@
       "prices": {
        "Cheapest (team page)": 695.18
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 695.18
+      }
      }
     ],
     "match_name": "Arsenal vs Real Madrid",
     "date": "09/12/2026",
     "currency": "GBP",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Real Madrid",
     "start": "2026-12-09T20:00:00+00:00",
     "competition": "Champions League",
@@ -46661,13 +47157,19 @@
       "prices": {
        "Cheapest (team page)": 161.81
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 161.81
+      }
      }
     ],
     "match_name": "Liverpool FC vs FC Porto",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "FC Porto",
     "start": "2026-12-09T20:00:00+00:00",
     "competition": "Champions League",
@@ -47047,13 +47549,19 @@
       "prices": {
        "Cheapest (team page)": 79.64
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 79.64
+      }
      }
     ],
     "match_name": "Borussia Dortmund vs Inter Milan",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Inter Milan",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
@@ -47407,13 +47915,19 @@
       "prices": {
        "Cheapest (team page)": 250.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 250.0
+      }
      }
     ],
     "match_name": "PSV Eindhoven vs Atl\u00e9tico Madrid",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Atl\u00e9tico Madrid",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
@@ -47744,13 +48258,19 @@
       "prices": {
        "Cheapest (team page)": 55.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 55.0
+      }
      }
     ],
     "match_name": "RC Lens vs Bodo Glimt",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Bodo Glimt",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
@@ -48043,31 +48563,39 @@
       "prices": {
        "Cheapest (team page)": 350.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Category 1": 550,
+       "Category 2": 325,
+       "Away Section": 645
+      }
      }
     ],
     "match_name": "LASK vs Fenerbah\u00e7e SK",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Fenerbah\u00e7e SK",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
     "latest_prices": {
      "Category 1": {
-      "min": 475,
+      "min": 550,
       "count": 1
      },
      "Category 2": {
-      "min": 400,
+      "min": 325,
       "count": 1
      },
      "Away Section": {
-      "min": 750,
+      "min": 645,
       "count": 2
      }
     },
-    "last_detail": "2026-11-26T17:49:05.185225"
+    "last_detail": "2026-12-02T11:39:53.499059"
    },
    {
     "url": "https://www.footballticketnet.com/champions-league/vfb-stuttgart-vs-lille-osc-mercedes-benz-arena-football-tickets/event/134313",
@@ -48341,13 +48869,19 @@
       "prices": {
        "Cheapest (team page)": 71.19
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 71.19
+      }
      }
     ],
     "match_name": "VfB Stuttgart vs Lille OSC",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Lille OSC",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
@@ -48637,13 +49171,19 @@
       "prices": {
        "Cheapest (team page)": 350.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 350.0
+      }
      }
     ],
     "match_name": "Bodo Glimt vs Atl\u00e9tico Madrid",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Atl\u00e9tico Madrid",
     "start": "2027-01-19T18:45:00+01:00",
     "competition": "Champions League",
@@ -48923,13 +49463,19 @@
       "prices": {
        "Cheapest (team page)": 155.82
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 155.82
+      }
      }
     ],
     "match_name": "Aston Villa vs Borussia Dortmund",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Borussia Dortmund",
     "start": "2027-01-19T20:00:00+00:00",
     "competition": "Champions League",
@@ -49220,13 +49766,19 @@
       "prices": {
        "Cheapest (team page)": 59.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 59.0
+      }
      }
     ],
     "match_name": "FC Porto vs SK Slavia Prague",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "SK Slavia Prague",
     "start": "2027-01-19T20:00:00+00:00",
     "competition": "Champions League",
@@ -49514,13 +50066,19 @@
       "prices": {
        "Cheapest (team page)": 399.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 399.0
+      }
      }
     ],
     "match_name": "Galatasaray vs Feyenoord",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Feyenoord",
     "start": "2027-01-19T20:45:00+03:00",
     "competition": "Champions League",
@@ -49853,13 +50411,19 @@
       "prices": {
        "Cheapest (team page)": 128.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 128.0
+      }
      }
     ],
     "match_name": "Real Madrid vs LASK",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "LASK",
     "start": "2027-01-19T21:00:00+01:00",
     "competition": "Champions League",
@@ -50188,13 +50752,19 @@
       "prices": {
        "Cheapest (team page)": 64.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 64.0
+      }
      }
     ],
     "match_name": "Inter Milan vs Liverpool FC",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Liverpool",
     "start": "2027-01-19T21:00:00+01:00",
     "competition": "Champions League",
@@ -50496,13 +51066,19 @@
       "prices": {
        "Cheapest (team page)": 126.9
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:39:53.499059",
+      "prices": {
+       "Cheapest (team page)": 126.9
+      }
      }
     ],
     "match_name": "VfB Stuttgart vs Club Brugge",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-02T07:36:01.539259",
+    "last_scraped": "2026-12-02T11:39:53.499059",
     "opponent": "Club Brugge",
     "start": "2027-01-19T21:00:00+01:00",
     "competition": "Champions League",
@@ -50525,7 +51101,7 @@
   ],
   "team_name": "Champions League",
   "team_url": "https://www.footballticketnet.com/champions-league-football-tickets",
-  "last_updated": "2026-12-02T07:36:01.539259"
+  "last_updated": "2026-12-02T11:39:53.499059"
  },
  "real-madrid": {
   "games": [
@@ -51332,6 +51908,12 @@
       "prices": {
        "Cheapest (team page)": 112.99
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 112.99
+      }
      }
     ],
     "match_name": "Real Madrid vs Getafe CF",
@@ -51379,7 +51961,7 @@
       "count": 70
      }
     },
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "last_detail": "2026-12-01T18:17:08.576059"
    },
    {
@@ -52194,6 +52776,12 @@
       "prices": {
        "Cheapest (team page)": 99.99
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 99.99
+      }
      }
     ],
     "match_name": "Real Madrid vs Levante UD",
@@ -52245,7 +52833,7 @@
       "count": 42
      }
     },
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "last_detail": "2026-12-01T18:17:08.576059"
    },
    {
@@ -53070,6 +53658,12 @@
       "prices": {
        "Cheapest (team page)": 128.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 128.0
+      }
      }
     ],
     "match_name": "Real Madrid vs LASK",
@@ -53121,7 +53715,7 @@
       "count": 36
      }
     },
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "last_detail": "2026-12-01T18:17:08.576059"
    },
    {
@@ -53927,6 +54521,20 @@
       "prices": {
        "Cheapest (team page)": 132.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Category 3": 139,
+       "Category 4": 132,
+       "Category 2 Lateral": 149,
+       "Category 1 Silver": 277.99,
+       "Category 1 Gold": 288,
+       "Category 1 Platinum": 304.98,
+       "Category 1": 204.99,
+       "Category 2": 168,
+       "Category 1 Premium": 251
+      }
      }
     ],
     "match_name": "Real Madrid vs Real Betis",
@@ -53939,43 +54547,43 @@
     "latest_prices": {
      "Category 3": {
       "min": 139,
-      "count": 30
+      "count": 31
      },
      "Category 4": {
       "min": 132,
-      "count": 34
+      "count": 35
      },
      "Category 2 Lateral": {
-      "min": 148,
-      "count": 42
+      "min": 149,
+      "count": 43
      },
      "Category 1 Silver": {
-      "min": 279.99,
-      "count": 32
+      "min": 277.99,
+      "count": 33
      },
      "Category 1 Gold": {
-      "min": 290.99,
-      "count": 45
+      "min": 288,
+      "count": 46
      },
      "Category 1 Platinum": {
-      "min": 307.98,
-      "count": 66
+      "min": 304.98,
+      "count": 67
      },
      "Category 1": {
       "min": 204.99,
-      "count": 46
+      "count": 47
      },
      "Category 2": {
       "min": 168,
-      "count": 39
+      "count": 40
      },
      "Category 1 Premium": {
-      "min": 253,
-      "count": 31
+      "min": 251,
+      "count": 32
      }
     },
-    "last_scraped": "2026-12-02T07:35:38.867859",
-    "last_detail": "2026-12-01T11:10:38.068259"
+    "last_scraped": "2026-12-02T11:23:16.770059",
+    "last_detail": "2026-12-02T11:23:16.770059"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-super-cup/real-madrid-vs-real-sociedad-tba-football-tickets/event/126846",
@@ -54940,6 +55548,12 @@
       "prices": {
        "Cheapest (team page)": 135.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 135.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Athletic Bilbao",
@@ -54987,7 +55601,7 @@
       "count": 35
      }
     },
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "last_detail": "2026-12-01T18:17:08.576059"
    },
    {
@@ -55785,6 +56399,12 @@
       "prices": {
        "Cheapest (team page)": 133.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 133.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Valencia CF",
@@ -55832,7 +56452,7 @@
       "count": 33
      }
     },
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "last_detail": "2026-12-01T11:10:38.068259"
    },
    {
@@ -58433,27 +59053,41 @@
       "prices": {
        "Cheapest (team page)": 108.99
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Category 3": 123.49,
+       "Category 4": 108.99,
+       "Category 2 Lateral": 143.94,
+       "Category 1 Silver": 215,
+       "Category 1 Gold": 239.99,
+       "Category 1 Platinum": 266.99,
+       "Category 1": 180.99,
+       "Category 2": 172.99,
+       "Category 1 Premium": 220.99
+      }
      }
     ],
     "match_name": "Real Madrid vs CA Osasuna",
     "date": "13/12/2026",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "opponent": "CA Osasuna",
     "start": "2026-12-13T21:00:00+01:00",
     "competition": "Spanish La Liga",
     "latest_prices": {
      "Category 3": {
-      "min": 123.94,
-      "count": 94
+      "min": 123.49,
+      "count": 95
      },
      "Category 4": {
-      "min": 109.99,
-      "count": 114
+      "min": 108.99,
+      "count": 113
      },
      "Category 2 Lateral": {
-      "min": 143.96,
+      "min": 143.94,
       "count": 93
      },
      "Category 1 Silver": {
@@ -58461,27 +59095,27 @@
       "count": 43
      },
      "Category 1 Gold": {
-      "min": 241.94,
-      "count": 72
+      "min": 239.99,
+      "count": 73
      },
      "Category 1 Platinum": {
-      "min": 268,
-      "count": 108
+      "min": 266.99,
+      "count": 107
      },
      "Category 1": {
-      "min": 181.94,
+      "min": 180.99,
       "count": 93
      },
      "Category 2": {
       "min": 172.99,
-      "count": 157
+      "count": 162
      },
      "Category 1 Premium": {
       "min": 220.99,
-      "count": 30
+      "count": 31
      }
     },
-    "last_detail": "2026-12-01T11:10:38.068259"
+    "last_detail": "2026-12-02T11:23:16.770059"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-la-liga/real-madrid-vs-rcd-espanyol-santiago-bernabeu-football-tickets/event/132066",
@@ -59169,13 +59803,19 @@
       "prices": {
        "Cheapest (team page)": 109.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 109.0
+      }
      }
     ],
     "match_name": "Real Madrid vs RCD Espanyol",
     "date": "14/03/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "opponent": "RCD Espanyol",
     "start": "2027-03-14T17:00:00+01:00",
     "competition": "Spanish La Liga",
@@ -59897,13 +60537,19 @@
       "prices": {
        "Cheapest (team page)": 298.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 298.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Atletico Madrid",
     "date": "04/04/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "opponent": "Atl\u00e9tico Madrid",
     "start": "2027-04-04T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -60621,13 +61267,19 @@
       "prices": {
        "Cheapest (team page)": 134.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 134.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Elche",
     "date": "21/04/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "opponent": "Elche",
     "start": "2027-04-21T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -61283,6 +61935,12 @@
       "prices": {
        "Cheapest (team page)": 360.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 360.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Real Sociedad",
@@ -61307,7 +61965,7 @@
     },
     "last_detail": "2026-12-01T11:10:38.068259",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-02T07:35:38.867859"
+    "last_scraped": "2026-12-02T11:23:16.770059"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-la-liga/real-madrid-vs-fc-barcelona-santiago-bernabeu-football-tickets/event/132057",
@@ -61653,13 +62311,19 @@
       "prices": {
        "Cheapest (team page)": 670.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 670.0
+      }
      }
     ],
     "match_name": "Real Madrid vs FC Barcelona",
     "date": "09/05/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "opponent": "FC Barcelona",
     "start": "2027-05-09T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -61877,13 +62541,19 @@
       "prices": {
        "Cheapest (team page)": 129.0
       }
+     },
+     {
+      "timestamp": "2026-12-02T11:23:16.770059",
+      "prices": {
+       "Cheapest (team page)": 129.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Racing de Santander",
     "date": "16/05/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-02T07:35:38.867859",
+    "last_scraped": "2026-12-02T11:23:16.770059",
     "opponent": "Racing de Santander",
     "start": "2027-05-16T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -61930,6 +62600,6 @@
   ],
   "team_name": "Real Madrid",
   "team_url": "https://www.footballticketnet.com/real-madrid-football-tickets",
-  "last_updated": "2026-12-02T07:35:38.867859"
+  "last_updated": "2026-12-02T11:23:16.770059"
  }
 }
