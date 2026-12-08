@@ -3012,6 +3012,12 @@
       "prices": {
        "Cheapest (team page)": 250.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 250.0
+      }
      }
     ],
     "match_name": "Arsenal vs Real Madrid",
@@ -3071,7 +3077,7 @@
       "count": 4
      }
     },
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "last_detail": "2026-12-07T02:46:51.642884"
    },
    {
@@ -4463,6 +4469,12 @@
       "prices": {
        "Cheapest (team page)": 219.6
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 219.6
+      }
      }
     ],
     "match_name": "Arsenal vs Manchester United",
@@ -4526,7 +4538,7 @@
       "count": 2
      }
     },
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "last_detail": "2026-12-06T09:39:20.756882"
    },
    {
@@ -5660,6 +5672,12 @@
       "prices": {
        "Cheapest (team page)": 134.65
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 134.65
+      }
      }
     ],
     "match_name": "Arsenal vs Ipswich Town",
@@ -5715,7 +5733,7 @@
       "count": 6
      }
     },
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "last_detail": "2026-12-06T09:39:20.756882"
    },
    {
@@ -6824,6 +6842,12 @@
       "prices": {
        "Cheapest (team page)": 106.56
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 106.56
+      }
      }
     ],
     "match_name": "Arsenal vs Brentford",
@@ -6879,7 +6903,7 @@
       "count": 9
      }
     },
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "last_detail": "2026-12-06T09:39:20.756882"
    },
    {
@@ -8022,6 +8046,12 @@
       "prices": {
        "Cheapest (team page)": 127.45
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 127.45
+      }
      }
     ],
     "match_name": "Arsenal vs Newcastle United",
@@ -8077,7 +8107,7 @@
       "count": 8
      }
     },
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "last_detail": "2026-12-06T09:39:20.756882"
    },
    {
@@ -9207,6 +9237,12 @@
       "prices": {
        "Cheapest (team page)": 90.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 90.0
+      }
      }
     ],
     "match_name": "Arsenal vs Sabah FC",
@@ -9262,7 +9298,7 @@
       "count": 7
      }
     },
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "last_detail": "2026-12-07T09:35:21.786484"
    },
    {
@@ -10411,6 +10447,12 @@
       "prices": {
        "Cheapest (team page)": 277.53
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 277.53
+      }
      }
     ],
     "match_name": "Arsenal vs Liverpool FC",
@@ -10474,7 +10516,7 @@
       "count": 1
      }
     },
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "last_detail": "2026-12-07T09:35:21.786484"
    },
    {
@@ -11517,13 +11559,19 @@
       "prices": {
        "Cheapest (team page)": 115.46
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 115.46
+      }
      }
     ],
     "match_name": "Arsenal vs AFC Bournemouth",
     "date": "13/12/2026",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "opponent": "AFC Bournemouth",
     "start": "2026-12-13T14:00:00+00:00",
     "competition": "Premier League",
@@ -12583,13 +12631,19 @@
       "prices": {
        "Cheapest (team page)": 148.73
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 148.73
+      }
      }
     ],
     "match_name": "Arsenal vs Fulham",
     "date": "20/02/2027",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "opponent": "Fulham",
     "start": "2027-02-20T15:00:00+00:00",
     "competition": "Premier League",
@@ -13614,13 +13668,19 @@
       "prices": {
        "Cheapest (team page)": 141.89
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 141.89
+      }
      }
     ],
     "match_name": "Arsenal vs Crystal Palace",
     "date": "03/03/2027",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "opponent": "Crystal Palace",
     "start": "2027-03-03T20:00:00+00:00",
     "competition": "Premier League",
@@ -14632,13 +14692,19 @@
       "prices": {
        "Cheapest (team page)": 189.05
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 189.05
+      }
      }
     ],
     "match_name": "Arsenal vs Sunderland",
     "date": "20/03/2027",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "opponent": "Sunderland",
     "start": "2027-03-20T15:00:00+00:00",
     "competition": "Premier League",
@@ -15410,6 +15476,12 @@
       "prices": {
        "Cheapest (team page)": 216.46
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 216.46
+      }
      }
     ],
     "match_name": "Arsenal vs Aston Villa",
@@ -15466,7 +15538,7 @@
     },
     "last_detail": "2026-12-06T09:39:20.756882",
     "team": "Arsenal",
-    "last_scraped": "2026-12-07T23:02:41.667393"
+    "last_scraped": "2026-12-08T02:18:52.554193"
    },
    {
     "url": "https://www.footballticketnet.com/premier-league/arsenal-vs-tottenham-hotspur-emirates-stadium-football-tickets/event/126924",
@@ -15835,13 +15907,19 @@
       "prices": {
        "Cheapest (team page)": 495.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:18:52.554193",
+      "prices": {
+       "Cheapest (team page)": 495.0
+      }
      }
     ],
     "match_name": "Arsenal vs Tottenham Hotspur",
     "date": "01/05/2027",
     "currency": "GBP",
     "team": "Arsenal",
-    "last_scraped": "2026-12-07T23:02:41.667393",
+    "last_scraped": "2026-12-08T02:18:52.554193",
     "opponent": "Tottenham Hotspur",
     "start": "2027-05-01T15:00:00+01:00",
     "competition": "Premier League",
@@ -16018,7 +16096,7 @@
   ],
   "team_name": "Arsenal",
   "team_url": "https://www.footballticketnet.com/arsenal-football-tickets",
-  "last_updated": "2026-12-07T23:02:41.667393"
+  "last_updated": "2026-12-08T02:18:52.554193"
  },
  "barcelona": {
   "games": [
@@ -19431,6 +19509,12 @@
       "prices": {
        "Cheapest (team page)": 369.74
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 369.87
+      }
      }
     ],
     "match_name": "FC Barcelona vs Manchester City",
@@ -19514,7 +19598,7 @@
       "count": 12
      }
     },
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "last_detail": "2026-12-06T09:56:02.681882"
    },
    {
@@ -20707,6 +20791,12 @@
       "prices": {
        "Cheapest (team page)": 175.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 175.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Real Sociedad",
@@ -20790,7 +20880,7 @@
       "count": 11
      }
     },
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "last_detail": "2026-12-06T09:56:02.681882"
    },
    {
@@ -21953,6 +22043,12 @@
       "prices": {
        "Cheapest (team page)": 131.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 131.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Elche",
@@ -22036,7 +22132,7 @@
       "count": 19
      }
     },
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "last_detail": "2026-12-06T09:56:02.681882"
    },
    {
@@ -23181,6 +23277,12 @@
       "prices": {
        "Cheapest (team page)": 183.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 183.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Como",
@@ -23252,7 +23354,7 @@
       "count": 19
      }
     },
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "last_detail": "2026-12-06T09:56:02.681882"
    },
    {
@@ -24432,6 +24534,12 @@
       "prices": {
        "Cheapest (team page)": 137.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 137.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Valencia CF",
@@ -24515,7 +24623,7 @@
       "count": 19
      }
     },
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "last_detail": "2026-12-06T09:56:02.681882"
    },
    {
@@ -26927,6 +27035,12 @@
       "prices": {
        "Cheapest (team page)": 138.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 138.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Levante UD",
@@ -27010,7 +27124,7 @@
       "count": 17
      }
     },
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "last_detail": "2026-12-06T09:56:02.681882"
    },
    {
@@ -28031,13 +28145,19 @@
       "prices": {
        "Cheapest (team page)": 170.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 170.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Real Betis",
     "date": "07/03/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "opponent": "Real Betis",
     "start": "2027-03-07T17:00:00+01:00",
     "competition": "Spanish La Liga",
@@ -29123,13 +29243,19 @@
       "prices": {
        "Cheapest (team page)": 148.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 148.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Deportivo La Coruna",
     "date": "14/03/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "opponent": "Deportivo La Coru\u00f1a",
     "start": "2027-03-14T17:00:00+01:00",
     "competition": "Spanish La Liga",
@@ -30232,13 +30358,19 @@
       "prices": {
        "Cheapest (team page)": 175.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 175.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Sevilla FC",
     "date": "04/04/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "opponent": "Sevilla FC",
     "start": "2027-04-04T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -31341,13 +31473,19 @@
       "prices": {
        "Cheapest (team page)": 182.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 182.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs RCD Espanyol",
     "date": "18/04/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "opponent": "RCD Espanyol",
     "start": "2027-04-18T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -32252,13 +32390,19 @@
       "prices": {
        "Cheapest (team page)": 309.14
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 309.23
+      }
      }
     ],
     "match_name": "FC Barcelona vs Atl\u00e9tico Madrid",
     "date": "02/02/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "opponent": "Atl\u00e9tico Madrid",
     "start": "2027-02-02T22:00:00+03:00",
     "competition": "Spanish Super Cup",
@@ -33261,13 +33405,19 @@
       "prices": {
        "Cheapest (team page)": 146.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 146.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs CA Osasuna",
     "date": "02/05/2027",
     "currency": "EUR",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-07T23:18:19.388193",
+    "last_scraped": "2026-12-08T02:33:55.606993",
     "opponent": "CA Osasuna",
     "start": "2027-05-02T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -33587,6 +33737,12 @@
       "prices": {
        "Cheapest (team page)": 170.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:33:55.606993",
+      "prices": {
+       "Cheapest (team page)": 170.0
+      }
      }
     ],
     "match_name": "FC Barcelona vs Malaga CF",
@@ -33671,12 +33827,12 @@
     },
     "last_detail": "2026-12-07T09:43:46.495684",
     "team": "FC Barcelona",
-    "last_scraped": "2026-12-07T23:18:19.388193"
+    "last_scraped": "2026-12-08T02:33:55.606993"
    }
   ],
   "team_name": "FC Barcelona",
   "team_url": "https://www.footballticketnet.com/fc-barcelona-football-tickets",
-  "last_updated": "2026-12-07T23:18:19.388193"
+  "last_updated": "2026-12-08T02:33:55.606993"
  },
  "champions-league": {
   "games": [
@@ -46241,13 +46397,19 @@
       "prices": {
        "Cheapest (team page)": 230.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 230.0
+      }
      }
     ],
     "match_name": "Villarreal CF vs Sabah FC",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Sabah FK",
     "start": "2026-12-08T18:45:00+01:00",
     "competition": "Champions League",
@@ -47190,13 +47352,19 @@
       "prices": {
        "Cheapest (team page)": 94.43
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 94.47
+      }
      }
     ],
     "match_name": "Aston Villa vs Paris Saint-Germain",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Paris Saint-Germain",
     "start": "2026-12-08T20:00:00+00:00",
     "competition": "Champions League",
@@ -48208,13 +48376,19 @@
       "prices": {
        "Cheapest (team page)": 65.06
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 84.12
+      }
      }
     ],
     "match_name": "Manchester United vs RB Leipzig",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "RB Leipzig",
     "start": "2026-12-08T20:00:00+00:00",
     "competition": "Champions League",
@@ -49334,13 +49508,19 @@
       "prices": {
        "Cheapest (team page)": 369.74
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 369.87
+      }
      }
     ],
     "match_name": "FC Barcelona vs Manchester City",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Manchester City",
     "start": "2026-12-08T21:00:00+01:00",
     "competition": "Champions League",
@@ -50320,13 +50500,19 @@
       "prices": {
        "Cheapest (team page)": 55.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 55.0
+      }
      }
     ],
     "match_name": "Bayern Munich vs SK Slavia Prague",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "SK Slavia Prague",
     "start": "2026-12-08T21:00:00+01:00",
     "competition": "Champions League",
@@ -51234,13 +51420,19 @@
       "prices": {
        "Cheapest (team page)": 54.99
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 54.99
+      }
      }
     ],
     "match_name": "SSC Napoli vs Club Brugge",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Club Brugge",
     "start": "2026-12-08T21:00:00+01:00",
     "competition": "Champions League",
@@ -51846,13 +52038,19 @@
       "prices": {
        "Cheapest (team page)": 75.98
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 75.98
+      }
      }
     ],
     "match_name": "AS Roma vs Sporting Lisbon",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Sporting Lisbon",
     "start": "2026-12-08T21:00:00+01:00",
     "competition": "Champions League",
@@ -53792,13 +53990,19 @@
       "prices": {
        "Cheapest (team page)": 300.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 300.0
+      }
      }
     ],
     "match_name": "AEK Athens vs Galatasaray",
     "date": "08/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Galatasaray",
     "start": "2026-12-08T22:00:00+02:00",
     "competition": "Champions League",
@@ -54377,13 +54581,19 @@
       "prices": {
        "Cheapest (team page)": 94.25
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 94.25
+      }
      }
     ],
     "match_name": "Real Betis vs Como",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Como",
     "start": "2026-12-09T18:45:00+01:00",
     "competition": "Champions League",
@@ -54936,13 +55146,19 @@
       "prices": {
        "Cheapest (team page)": 41.24
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 41.24
+      }
      }
     ],
     "match_name": "SK Slovan Bratislava vs Shakhtar Donetsk",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Shakhtar Donetsk",
     "start": "2026-12-09T18:45:00+01:00",
     "competition": "Champions League",
@@ -55587,13 +55803,19 @@
       "prices": {
        "Cheapest (team page)": 298.87
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 298.98
+      }
      }
     ],
     "match_name": "Arsenal vs Real Madrid",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Real Madrid",
     "start": "2026-12-09T20:00:00+00:00",
     "competition": "Champions League",
@@ -56258,13 +56480,19 @@
       "prices": {
        "Cheapest (team page)": 179.32
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 179.39
+      }
      }
     ],
     "match_name": "Liverpool FC vs FC Porto",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "FC Porto",
     "start": "2026-12-09T20:00:00+00:00",
     "competition": "Champions League",
@@ -56876,13 +57104,19 @@
       "prices": {
        "Cheapest (team page)": 41.72
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 41.72
+      }
      }
     ],
     "match_name": "Borussia Dortmund vs Inter Milan",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Inter Milan",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
@@ -57454,13 +57688,19 @@
       "prices": {
        "Cheapest (team page)": 360.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 340.0
+      }
      }
     ],
     "match_name": "PSV Eindhoven vs Atl\u00e9tico Madrid",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Atl\u00e9tico Madrid",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
@@ -58009,13 +58249,19 @@
       "prices": {
        "Cheapest (team page)": 35.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 35.0
+      }
      }
     ],
     "match_name": "RC Lens vs Bodo Glimt",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Bodo Glimt",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
@@ -58528,13 +58774,19 @@
       "prices": {
        "Cheapest (team page)": 300.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 300.0
+      }
      }
     ],
     "match_name": "LASK vs Fenerbah\u00e7e SK",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Fenerbah\u00e7e SK",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
@@ -59048,13 +59300,19 @@
       "prices": {
        "Cheapest (team page)": 55.02
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 55.0
+      }
      }
     ],
     "match_name": "VfB Stuttgart vs Lille OSC",
     "date": "09/12/2026",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Lille OSC",
     "start": "2026-12-09T21:00:00+01:00",
     "competition": "Champions League",
@@ -59560,13 +59818,19 @@
       "prices": {
        "Cheapest (team page)": 350.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 350.0
+      }
      }
     ],
     "match_name": "Bodo Glimt vs Atl\u00e9tico Madrid",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Atl\u00e9tico Madrid",
     "start": "2027-01-19T18:45:00+01:00",
     "competition": "Champions League",
@@ -60066,13 +60330,19 @@
       "prices": {
        "Cheapest (team page)": 155.41
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 155.47
+      }
      }
     ],
     "match_name": "Aston Villa vs Borussia Dortmund",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Borussia Dortmund",
     "start": "2027-01-19T20:00:00+00:00",
     "competition": "Champions League",
@@ -60579,13 +60849,19 @@
       "prices": {
        "Cheapest (team page)": 59.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 59.0
+      }
      }
     ],
     "match_name": "FC Porto vs SK Slavia Prague",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "SK Slavia Prague",
     "start": "2027-01-19T20:00:00+00:00",
     "competition": "Champions League",
@@ -61089,13 +61365,19 @@
       "prices": {
        "Cheapest (team page)": 399.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 399.0
+      }
      }
     ],
     "match_name": "Galatasaray vs Feyenoord",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Feyenoord",
     "start": "2027-01-19T20:45:00+03:00",
     "competition": "Champions League",
@@ -61662,13 +61944,19 @@
       "prices": {
        "Cheapest (team page)": 128.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 128.0
+      }
      }
     ],
     "match_name": "Real Madrid vs LASK",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "LASK",
     "start": "2027-01-19T21:00:00+01:00",
     "competition": "Champions League",
@@ -62213,13 +62501,19 @@
       "prices": {
        "Cheapest (team page)": 70.99
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 70.99
+      }
      }
     ],
     "match_name": "Inter Milan vs Liverpool FC",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Liverpool",
     "start": "2027-01-19T21:00:00+01:00",
     "competition": "Champions League",
@@ -62741,13 +63035,19 @@
       "prices": {
        "Cheapest (team page)": 128.51
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 128.51
+      }
      }
     ],
     "match_name": "VfB Stuttgart vs Club Brugge",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "Club Brugge",
     "start": "2027-01-19T21:00:00+01:00",
     "competition": "Champions League",
@@ -62957,13 +63257,19 @@
       "prices": {
        "Cheapest (team page)": 10.01
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:14.626393",
+      "prices": {
+       "Cheapest (team page)": 10.01
+      }
      }
     ],
     "match_name": "Lille OSC vs SK Slovan Bratislava",
     "date": "19/01/2027",
     "currency": "EUR",
     "team": "Champions League",
-    "last_scraped": "2026-12-07T23:18:38.690393",
+    "last_scraped": "2026-12-08T02:34:14.626393",
     "opponent": "SK Slovan Bratislava",
     "start": "2027-01-19T21:00:00+01:00",
     "competition": "Champions League",
@@ -62986,7 +63292,7 @@
   ],
   "team_name": "Champions League",
   "team_url": "https://www.footballticketnet.com/champions-league-football-tickets",
-  "last_updated": "2026-12-07T23:18:38.690393"
+  "last_updated": "2026-12-08T02:34:14.626393"
  },
  "real-madrid": {
   "games": [
@@ -64025,6 +64331,12 @@
       "prices": {
        "Cheapest (team page)": 110.99
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 110.99
+      }
      }
     ],
     "match_name": "Real Madrid vs Getafe CF",
@@ -64072,7 +64384,7 @@
       "count": 72
      }
     },
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "last_detail": "2026-12-06T10:11:31.957882"
    },
    {
@@ -65121,6 +65433,12 @@
       "prices": {
        "Cheapest (team page)": 99.99
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 99.99
+      }
      }
     ],
     "match_name": "Real Madrid vs Levante UD",
@@ -65172,7 +65490,7 @@
       "count": 77
      }
     },
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "last_detail": "2026-12-06T10:11:31.957882"
    },
    {
@@ -66231,6 +66549,12 @@
       "prices": {
        "Cheapest (team page)": 128.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 128.0
+      }
      }
     ],
     "match_name": "Real Madrid vs LASK",
@@ -66282,7 +66606,7 @@
       "count": 36
      }
     },
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "last_detail": "2026-12-06T10:11:31.957882"
    },
    {
@@ -67320,6 +67644,12 @@
       "prices": {
        "Cheapest (team page)": 110.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 110.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Real Betis",
@@ -67367,7 +67697,7 @@
       "count": 63
      }
     },
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "last_detail": "2026-12-06T10:11:31.957882"
    },
    {
@@ -68565,6 +68895,12 @@
       "prices": {
        "Cheapest (team page)": 135.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 135.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Athletic Bilbao",
@@ -68612,7 +68948,7 @@
       "count": 32
      }
     },
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "last_detail": "2026-12-06T10:11:31.957882"
    },
    {
@@ -69642,6 +69978,12 @@
       "prices": {
        "Cheapest (team page)": 133.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 133.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Valencia CF",
@@ -69689,7 +70031,7 @@
       "count": 34
      }
     },
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "last_detail": "2026-12-06T10:11:31.957882"
    },
    {
@@ -72522,13 +72864,19 @@
       "prices": {
        "Cheapest (team page)": 91.41
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 98.0
+      }
      }
     ],
     "match_name": "Real Madrid vs CA Osasuna",
     "date": "13/12/2026",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "opponent": "CA Osasuna",
     "start": "2026-12-13T21:00:00+01:00",
     "competition": "Spanish La Liga",
@@ -73490,13 +73838,19 @@
       "prices": {
        "Cheapest (team page)": 109.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 109.0
+      }
      }
     ],
     "match_name": "Real Madrid vs RCD Espanyol",
     "date": "14/03/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "opponent": "RCD Espanyol",
     "start": "2027-03-14T17:00:00+01:00",
     "competition": "Spanish La Liga",
@@ -74450,13 +74804,19 @@
       "prices": {
        "Cheapest (team page)": 298.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 298.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Atletico Madrid",
     "date": "04/04/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "opponent": "Atl\u00e9tico Madrid",
     "start": "2027-04-04T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -75406,13 +75766,19 @@
       "prices": {
        "Cheapest (team page)": 134.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 134.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Elche",
     "date": "21/04/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "opponent": "Elche",
     "start": "2027-04-21T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -76288,6 +76654,12 @@
       "prices": {
        "Cheapest (team page)": 360.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 360.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Real Sociedad",
@@ -76312,7 +76684,7 @@
     },
     "last_detail": "2026-12-06T10:11:31.957882",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-07T23:18:28.927393"
+    "last_scraped": "2026-12-08T02:34:05.190193"
    },
    {
     "url": "https://www.footballticketnet.com/spanish-la-liga/real-madrid-vs-fc-barcelona-santiago-bernabeu-football-tickets/event/132057",
@@ -76883,13 +77255,19 @@
       "prices": {
        "Cheapest (team page)": 670.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 670.0
+      }
      }
     ],
     "match_name": "Real Madrid vs FC Barcelona",
     "date": "09/05/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "opponent": "FC Barcelona",
     "start": "2027-05-09T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -77331,13 +77709,19 @@
       "prices": {
        "Cheapest (team page)": 129.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 129.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Racing de Santander",
     "date": "16/05/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "opponent": "Racing de Santander",
     "start": "2027-05-16T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -77445,13 +77829,19 @@
       "prices": {
        "Cheapest (team page)": 144.0
       }
+     },
+     {
+      "timestamp": "2026-12-08T02:34:05.190193",
+      "prices": {
+       "Cheapest (team page)": 144.0
+      }
      }
     ],
     "match_name": "Real Madrid vs Deportivo La Coruna",
     "date": "30/05/2027",
     "currency": "EUR",
     "team": "Real Madrid",
-    "last_scraped": "2026-12-07T23:18:28.927393",
+    "last_scraped": "2026-12-08T02:34:05.190193",
     "opponent": "Deportivo La Coru\u00f1a",
     "start": "2027-05-30T17:00:00+02:00",
     "competition": "Spanish La Liga",
@@ -77498,6 +77888,6 @@
   ],
   "team_name": "Real Madrid",
   "team_url": "https://www.footballticketnet.com/real-madrid-football-tickets",
-  "last_updated": "2026-12-07T23:18:28.927393"
+  "last_updated": "2026-12-08T02:34:05.190193"
  }
 }
