@@ -1,6 +1,6 @@
 {
- "started": "2026-12-13T02:07:29",
- "finished": "2026-12-13T02:22:46",
+ "started": "2026-12-13T05:22:50",
+ "finished": "2026-12-13T05:39:02",
  "ok": [
   "arsenal",
   "barcelona",
@@ -10,5 +10,5 @@
  "failed": [],
  "games_full": 0,
  "games_cheapest_only": 64,
- "bot_check_until": "2026-12-13T03:22:10.094962"
+ "bot_check_until": "2026-12-13T06:38:25.712455"
 }
